@@ -1,0 +1,66 @@
+{
+  "frozen_data": {
+    "distinct_tasks": 152,
+    "windows": 224,
+    "action_rows": 342,
+    "supervised_action_tokens": 5783,
+    "accepted_actions_by_evidence": {
+      "LOCAL_BEHAVIOR": 166,
+      "TASK_REPAIR": 3,
+      "NORMAL_REFERENCE": 173
+    },
+    "repositories": [
+      "fastapi/fastapi",
+      "textualize/rich",
+      "psf/requests",
+      "encode/httpx"
+    ]
+  },
+  "rich_h2160": {
+    "task": "rich_h2160",
+    "file": "rich/console.py",
+    "teacher_tests_exit": 0,
+    "original_tests_exit": 1,
+    "original_calibration": "DISCRIMINATING_EMPTY_FAILS_REFERENCE_PASSES",
+    "positive_positions": 22,
+    "changed_value_positions": 4
+  },
+  "all_three_repaired_tasks": {
+    "scored_sites": 63,
+    "qat_target_probability_below_0_9": 0
+  },
+  "jinja_h1240": {
+    "base": {
+      "resolved": false,
+      "tool_calls": 28,
+      "test_exit_code": 1,
+      "changed_files": [
+        "reproduce_issue.py"
+      ]
+    },
+    "cekl": {
+      "resolved": true,
+      "tool_calls": 20,
+      "test_exit_code": 0,
+      "changed_files": [
+        "src/jinja2/lexer.py"
+      ]
+    }
+  },
+  "kaggle_public_single_runs": {
+    "patchsmith_t02": {
+      "base": "0.20",
+      "ce": "0.15"
+    },
+    "v2_t02": {
+      "base": "0.13",
+      "cekl": "0.15"
+    }
+  },
+  "fastapi_9425_rejected_observation": {
+    "decision": "REJECT",
+    "http_status_in_reproducer": 204,
+    "failure_stage": "route registration",
+    "target_return_annotation_reached": false
+  }
+}
