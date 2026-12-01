@@ -23,7 +23,41 @@
     "original_tests_exit": 1,
     "original_calibration": "DISCRIMINATING_EMPTY_FAILS_REFERENCE_PASSES",
     "positive_positions": 22,
-    "changed_value_positions": 4
+    "changed_value_positions": 4,
+    "first_review": {
+      "reviewer": "gpt-6-luna/max",
+      "student_arm": "t02",
+      "cut_request": 19,
+      "paid_tool_calls_remaining": 10
+    },
+    "second_review": {
+      "scope": "TASK_REPAIR",
+      "decision": "ACCEPT",
+      "completion_offsets_zero_based": [
+        319,
+        320,
+        321,
+        323,
+        326,
+        327,
+        328,
+        329,
+        333,
+        334,
+        335,
+        343,
+        344,
+        345,
+        346,
+        403,
+        404,
+        405,
+        413,
+        414,
+        415,
+        416
+      ]
+    }
   },
   "all_three_repaired_tasks": {
     "scored_sites": 63,
@@ -62,5 +96,33 @@
     "http_status_in_reproducer": 204,
     "failure_stage": "route registration",
     "target_return_annotation_reached": false
+  },
+  "collection_and_review": {
+    "student": "Gemma 4 31B IT QAT W4A16",
+    "generation_temperatures": [
+      0.2,
+      1.0
+    ],
+    "public_development_tasks": 129,
+    "additional_public_repository_tasks": 210,
+    "student_trajectories_reviewed": 678,
+    "first_review": {
+      "reviewer": "gpt-6-luna/max",
+      "output": "replayable cut and improvement criterion",
+      "distinct_planned_cuts": 481
+    },
+    "continuation": {
+      "teacher": "Gemma 4 31B IT BF16",
+      "max_new_tool_actions_per_cut": 4,
+      "scoring_temperature": 1,
+      "teacher_top_k": 64,
+      "include_complement_bucket": true
+    },
+    "second_review": {
+      "reviewer": "gpt-6-luna/max",
+      "candidate_actions_reviewed": 1309,
+      "accepted_actions": 342,
+      "output": "evidence, scope and approved completion offsets"
+    }
   }
 }
